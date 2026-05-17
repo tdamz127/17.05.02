@@ -1,0 +1,110 @@
+.bybit-card { border:1px solid #e6e9ec; border-radius:10px; padding:16px; box-shadow:0 6px 18px rgba(0,0,0,0.04); margin-bottom:14px; background:#fff; }
+.bybit-card.blue { background:#f4f8ff; border-color:#d3e3ff; }
+.bybit-card.orange { background:#fff6ef; border-color:#ffd9b3; }
+.bybit-card.purple { background:#f9f6ff; border-color:#dec9ff; }
+.bybit-card.teal { background:#f2fbf9; border-color:#c4ede3; }
+.bybit-card.gradient { background:linear-gradient(135deg,#eef5ff 0%,#fdf6ff 100%); border-color:#e1e6ff; }
+.bybit-title { font-size:16px; font-weight:700; margin-bottom:12px; color:#2c3e50; }
+.bybit-row { display:flex; gap:12px; flex-wrap:wrap; }
+.bybit-row .field { flex:1 1 220px; }
+
+/* Inputs/Selects: tăng chiều cao, line-height đủ, font không bị cắt */
+.bybit-row input,
+.bybit-row select {
+  width:100%;
+  padding:10px 12px;
+  min-height:44px;
+  border:1px solid #ccd2dc;
+  border-radius:6px;
+  background:#fff;
+  font-size:14.5px;
+  line-height:1.35;
+  color:#2c3e50;
+}
+
+.bybit-btn { background:#ff9800; color:#fff; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; font-weight:700; font-size:15px; display:inline-flex; align-items:center; justify-content:center; gap:6px; text-decoration:none; line-height:1.2; }
+.bybit-btn.secondary { background:#1976d2; }
+.bybit-btn:hover { background:#fb8c00; }
+.bybit-btn.secondary:hover { background:#1565c0; }
+.bybit-btn.swap { background:#8e44ad; padding:6px 8px; font-size:13px; min-width:50px; }
+.bybit-btn-fixed { min-width:150px; white-space:nowrap; }
+.bybit-loading { margin-left:8px; color:#555; vertical-align:middle; font-size:14px; }
+
+/* Bảng: thêm đệm, table-layout fixed, góc bo và border sáng */
+.bybit-table { width:100%; table-layout:fixed; border-collapse:separate; border-spacing:0; font-size:15.5px; margin-top:6px; border:1px solid #dfe4ed; border-radius:12px; overflow:hidden; background:#fff; }
+.bybit-table thead th { background:#edf2fb; color:#2f3d4a; font-weight:700; letter-spacing:0.2px; border-bottom:1px solid #d7dfea; }
+.bybit-table th, .bybit-table td { padding:14px 16px; border:1px solid #e4e9f1; }
+.bybit-table th:first-child, .bybit-table td:first-child { padding-left:18px; }
+.bybit-table th:last-child,  .bybit-table td:last-child  { padding-right:18px; }
+.bybit-table td { background:#fff; }
+.bybit-table tbody tr:nth-child(odd) td { background:#f8fbff; }
+.bybit-table tbody tr:hover td { background:#eef4ff; }
+.bybit-table th:nth-child(n), .bybit-table td:nth-child(n) { text-align:left; }
+.bybit-table th:nth-child(n+2), .bybit-table td:nth-child(n+2) { text-align:right; }
+.bybit-table thead th:first-child { border-top-left-radius:12px; }
+.bybit-table thead th:last-child  { border-top-right-radius:12px; }
+.bybit-table tbody tr:last-child td:first-child { border-bottom-left-radius:12px; }
+.bybit-table tbody tr:last-child td:last-child  { border-bottom-right-radius:12px; }
+.bybit-table th:nth-child(1) { min-width:110px; }
+.bybit-table th:nth-child(2),
+.bybit-table th:nth-child(3),
+.bybit-table th:nth-child(4),
+.bybit-table th:nth-child(5),
+.bybit-table th:nth-child(6) { min-width:95px; }
+
+/* Badge & boxes */
+.badge-status { display:inline-block; padding:5px 9px; border-radius:12px; font-size:12px; color:#fff; background:#9e9e9e; }
+.addr-box { background:#fff; border:1px solid #e6e9ec; border-radius:8px; padding:12px; margin-top:8px; }
+.addr-box strong { display:block; color:#2c3e50; margin-bottom:4px; }
+.addr-item { margin-bottom:8px; }
+.addr-item:last-child { margin-bottom:0; }
+.help-note { color:#666; font-size:13px; }
+
+/* Main tab bar */
+.bybit-tabs { display:flex; gap:10px; margin-bottom:12px; flex-wrap:wrap; padding:8px; background:linear-gradient(145deg,#f5f8ff 0%,#eef2ff 100%); border:1px solid #dce5ff; border-radius:12px; box-shadow:0 6px 18px rgba(13,71,161,0.08); }
+.bybit-tab-btn { padding:8px 14px; border:1px solid #cfd8ea; border-radius:10px; background:#fff; cursor:pointer; font-weight:700; font-size:13px; color:#243447; box-shadow:0 2px 6px rgba(0,0,0,0.06); transition:all 0.15s ease; }
+.bybit-tab-btn:hover { border-color:#1976d2; color:#1976d2; background:#f1f6ff; transform:translateY(-1px); }
+.bybit-tab-btn.active { background:linear-gradient(135deg,#1976d2 0%,#0d47a1 100%); color:#fff; border-color:#0d47a1; box-shadow:0 6px 16px rgba(25,118,210,0.25); transform:translateY(-1px); }
+.bybit-tab-pane { display:none; }
+.bybit-tab-pane.active { display:block; }
+
+/* Subtab bar */
+.bybit-subtab-container { display:flex; gap:8px; margin:6px 0 14px 0; flex-wrap:wrap; padding:6px 8px; background:#f9fafc; border:1px dashed #d3daeb; border-radius:10px; }
+.bybit-subtab-btn { padding:7px 12px; border:1px solid #e2d5f6; border-radius:999px; background:#f7f1ff; color:#553c9a; font-size:13px; font-weight:700; box-shadow:0 1px 3px rgba(85,60,154,0.12); transition:all 0.15s ease; }
+.bybit-subtab-btn:hover { border-color:#8e44ad; color:#8e44ad; background:#f1e6ff; transform:translateY(-1px); }
+.bybit-subtab-btn.active { background:linear-gradient(135deg,#8e44ad 0%,#6c3483 100%); color:#fff; border-color:#6c3483; box-shadow:0 4px 12px rgba(108,52,131,0.3); }
+.bybit-subtab-pane { display:none; }
+.bybit-subtab-pane.active { display:block; }
+
+.bybit-toggle-row { display:flex; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
+.history-box { margin-top:12px; }
+
+.bybit-control-row { align-items:center; }
+.bybit-inline-notice { min-height:18px; line-height:18px; white-space:nowrap; }
+.bybit-inline-progress { min-height:18px; line-height:18px; color:#2c3e50; white-space:nowrap; }
+
+.bybit-subpanel { flex:1 1 340px; border:1px solid #d6d9de; border-radius:10px; padding:12px; background:#fff; box-shadow:0 3px 10px rgba(0,0,0,0.05); }
+.bybit-subtitle { font-size:15px; font-weight:700; color:#2c3e50; margin-bottom:8px; }
+
+/* Nút kiểm tra & chuyển trong tab nội bộ: cao vừa input, font lớn hơn */
+#bybit_xt_check_btn,
+#bybit_xt_btn {
+  height:44px;
+  padding:0 16px;
+  font-size:15.5px;
+  font-weight:700;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  line-height:1.2;
+}
+#bybit_xt_check_loading,
+#bybit_xt_loading {
+  font-size:14px;
+  line-height:1.2;
+}
+
+/* Status dòng thông báo ở tab nội bộ: to hơn */
+#bybit_xt_status {
+  font-size:15.5px;
+}
